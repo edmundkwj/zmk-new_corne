@@ -8,6 +8,8 @@ manifest:
       url-base: https://github.com/cormoran
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: urob
+      url-base: https://github.com/urob
 
   projects:
     - name: zmk
@@ -56,6 +58,9 @@ manifest:
       import: true
     - name: zmk-feature-runtime-tapdance
       import: true
+    - name: zmk-helpers
+      remote: urob
+      revision: main
 
   self:
     path: config
