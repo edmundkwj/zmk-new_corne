@@ -280,8 +280,8 @@
             display-name = "QWERTY";
             bindings = <
     &kp TAB            &kp Q         &kp W        &kp E        &kp R          &kp T                          &kp UP               &kp Y      &kp U          &kp I         &kp O        &kp P            &kp ESC
-    &lr_rep L_LOWER 0  &hml LCTRL A  &hml LALT S  &hml LGUI D  &hml LSHIFT F  &kp G                 &kp LEFT &kp ENTER &kp RIGHT  &kp H      &hmr LSHIFT J  &hmr LGUI K   &hmr LALT L  &hmr LCTRL SEMI  &lt L_LOWER SQT
-    &mo L_UPPER        &kp Z         &kp X        &kp C        &kp V          &kp B     &kp SPACE            &kp DOWN             &kp N      &kp M          &kp COMMA     &kp DOT      &kp FSLH         &mo L_UPPER
+    &lr_rep L_UPPER 0  &hml LCTRL A  &hml LALT S  &hml LGUI D  &hml LSHIFT F  &kp G                 &kp LEFT &kp ENTER &kp RIGHT  &kp H      &hmr LSHIFT J  &hmr LGUI K   &hmr LALT L  &hmr LCTRL SEMI  &lt L_LOWER SQT
+    &mo L_LOWER        &kp Z         &kp X        &kp C        &kp V          &kp B     &kp SPACE            &kp DOWN             &kp N      &kp M          &kp COMMA     &kp DOT      &kp FSLH         &mo L_UPPER
                                                   &sl L_VIM    &kp LSHIFT     &kp SPACE                                           &kp ENTER  &bs_del_hyper  &sl L_EDIT
             >;
 
@@ -291,10 +291,10 @@
         lower_layer {
             display-name = "LOWER";
             bindings = <
-    &trans  &kp N1           &kp N2          &kp N3        &kp N4        &kp N5                                      &mmv MOVE_UP    &kp N6           &kp N7           &kp N8           &kp N9           &kp N0    &kp BSPC
-    &trans  &bt BT_CLR_ALL   &bt BT_SEL 0    &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3                &mmv MOVE_LEFT  &mkp LCLK       &mmv MOVE_RIGHT  &kp LEFT         &kp DOWN         &kp UP           &kp RIGHT        &kp HOME  &kp PG_UP
-    &trans  &rgb_ug RGB_OFF  &rgb_ug RGB_ON  &trans        &trans        &rgb_ug RGB_EFF  &kp C_MUTE                 &mmv MOVE_DOWN  &rgb_ug RGB_EFR  &rgb_ug RGB_SPI  &rgb_ug RGB_BRI  &rgb_ug RGB_BRD  &kp END   &kp PG_DN
-                                            &trans        &trans        &trans                                      &kp INS         &kp DEL          &trans
+    &kp BSPC          &kp N1   &kp N2 &kp N3   &kp N4   &kp N5      &kp KP_PLUS                         &kp UP               &kp MINUS    &kp LPAR    &kp RPAR  &kp BSLH   &kp GRAVE
+    &kp LG(LS(N4))    &kp N6   &kp N7 &kp N8   &kp N9   &kp N0      &kp LS(N8)                 &kp LEFT &kp ENTER &kp RIGHT  &kp PIPE     &kp LBKT    &kp RBKT  &kp COLON   &kp LS(MINUS)
+    &trans            &trans   &trans &trans   &trans   &kp CAPS    &kp EQUAL     &kp SPACE            &kp DOWN              &kp QUESTION &kp LBRC    &kp RBRC  &kp SLASH   &kp TILDE
+                                               &trans   &trans      &trans                                                   &trans       &trans      &trans   
             >;
 
             sensor-bindings = <&rsr_vol &rsr_trans>;
@@ -303,34 +303,34 @@
         raise_layer {
             display-name = "UPPER";
             bindings = <
-&kp DEL  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &mmv MOVE_UP  &kp GRAVE  &kp EXCL  &kp AT  &kp HASH  &kp DOLLAR  &kp PRCNT
-&trans  &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &mmv MOVE_LEFT  &mkp LCLK  &mmv MOVE_RIGHT  &kp LT  &kp GT  &kp CARET  &kp AMPS  &kp QUESTION  &kp DQT
-&trans  &trans  &trans  &trans  &trans  &trans  &kp C_MUTE  &mmv MOVE_DOWN  &trans  &trans  &trans  &trans  &trans  &trans
-                                       &trans       &trans   &trans                           &trans     &trans   &trans
+    &kp DEL     &kp F1    &kp F2       &kp F3       &kp F4       &kp F5                       &kp UP               &kp GRAVE &kp EXCL &kp AT     &kp HASH  &kp DOLLAR     &kp PRCNT
+    &trans      &kp F6    &kp F7       &kp F8       &kp F9       &kp F10             &kp LEFT &kp ENTER &kp RIGHT  &kp LT    &kp GT   &kp CARET  &kp AMPS  &kp QUESTION   &kp DQT
+    &trans      &trans    &trans       &trans       &trans       &trans   &kp SPACE           &kp DOWN             &trans    &trans   &trans     &trans    &trans         &trans
+                                               &trans   &trans      &trans                                         &trans    &trans   &trans
             >;
 
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
 
-        layer_3 {
+        bt_layer {
             display-name = "CODE_EDIT";
             bindings = <
-&kp ESC  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &mmv MOVE_UP  &trans  &kp RA(LEFT)  &kp UP  &kp RA(RIGHT)  &trans  &trans
-&trans  &bt BT_NXT  &bt BT_PRV  &trans  &trans  &bt BT_CLR  &mmv MOVE_LEFT  &mkp LCLK  &mmv MOVE_RIGHT  &trans  &kp LEFT  &kp DOWN  &kp RIGHT  &trans  &trans
-&trans  &studio_unlock  &trans  &trans  &trans  &trans  &kp C_MUTE  &mmv MOVE_DOWN  &trans  &trans  &trans  &trans  &trans  &trans
-                                                     &trans            &trans         &trans                                &trans        &trans        &trans
+    &kp ESC   &bt BT_SEL 0    &bt BT_SEL 1   &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                  &kp UP               &trans   &kp RA(LEFT)  &kp UP    &kp RA(RIGHT)  &trans  &trans
+    &trans    &bt BT_NXT      &bt BT_PRV     &trans        &trans        &bt BT_CLR           &kp LEFT &kp ENTER &kp RIGHT  &trans   &kp LEFT      &kp DOWN  &kp RIGHT      &trans  &trans
+    &trans    &studio_unlock  &trans         &trans        &trans        &trans     &kp SPACE          &kp DOWN             &trans   &trans        &trans    &trans         &trans  &trans
+                                             &trans        &trans        &trans                                             &trans   &trans        &trans
             >;
 
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
 
-        layer_4 {
+        vim_layer {
             display-name = "VIM";
             bindings = <
-&trans  &vim_q  &vim_w  &trans  &trans  &trans  &mmv MOVE_UP  &tmux_prev_win  &kp LC(D)  &kp LC(U)  &tmux_next_win  &trans  &trans
-&trans  &trans  &vim_pbuf  &trans  &vim_nbuf  &trans  &mmv MOVE_LEFT  &mkp LCLK  &mmv MOVE_RIGHT  &tmux_left  &tmux_down  &tmux_up  &tmux_right  &trans  &trans
-&trans  &tmux_max_pane  &kp LG(X)  &vim_ciw  &vim_diw  &trans  &kp C_MUTE  &mmv MOVE_DOWN  &trans  &trans  &trans  &trans  &trans  &trans
-                                       &trans      &trans      &trans                             &trans          &kp LC(W)    &trans
+    &trans   &vim_q           &vim_w       &trans      &trans      &trans                        &kp UP               &tmux_prev_win  &kp LC(D)    &kp LC(U)  &tmux_next_win  &trans   &trans
+    &trans   &trans           &vim_pbuf    &trans      &vim_nbuf   &trans               &kp LEFT &kp ENTER &kp RIGHT  &tmux_left      &tmux_down   &tmux_up   &tmux_right     &trans   &trans
+    &trans   &tmux_max_pane   &kp LG(X)    &vim_ciw    &vim_diw    &trans   &kp SPACE            &kp DOWN             &trans          &trans       &trans     &trans          &trans   &trans
+                                        &trans        &trans       &trans                                             &trans          &kp LC(W)    &trans
             >;
 
             sensor-bindings = <&rsr_vol &rsr_trans>;
