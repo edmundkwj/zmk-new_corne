@@ -280,8 +280,8 @@
             display-name = "QWERTY";
             bindings = <
     &kp TAB            &kp Q         &kp W        &kp E        &kp R          &kp T                          &kp UP               &kp Y      &kp U          &kp I         &kp O        &kp P            &kp ESC
-    &lr_rep L_UPPER 0  &hml LCTRL A  &hml LALT S  &hml LGUI D  &hml LSHIFT F  &kp G                 &kp LEFT &kp ENTER &kp RIGHT  &kp H      &hmr LSHIFT J  &hmr LGUI K   &hmr LALT L  &hmr LCTRL SEMI  &lt L_LOWER SQT
-    &mo L_LOWER        &kp Z         &kp X        &kp C        &kp V          &kp B     &kp SPACE            &kp DOWN             &kp N      &kp M          &kp COMMA     &kp DOT      &kp FSLH         &mo L_UPPER
+    &lr_rep L_LOWER 0  &hml LCTRL A  &hml LALT S  &hml LGUI D  &hml LSHIFT F  &kp G                 &kp LEFT &kp ENTER &kp RIGHT  &kp H      &hmr LSHIFT J  &hmr LGUI K   &hmr LALT L  &hmr LCTRL SEMI  &lt L_LOWER SQT
+    &mo L_UPPER        &kp Z         &kp X        &kp C        &kp V          &kp B     &kp SPACE            &kp DOWN             &kp N      &kp M          &kp COMMA     &kp DOT      &kp FSLH         &mo L_UPPER
                                                   &sl L_VIM    &kp LSHIFT     &kp SPACE                                           &kp ENTER  &bs_del_hyper  &sl L_EDIT
             >;
 
