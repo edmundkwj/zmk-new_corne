@@ -8,6 +8,12 @@ manifest:
       url-base: https://github.com/cormoran
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: urob
+      url-base: https://github.com/urob
+    - name: rafaelromao
+      url-base: https://github.com/rafaelromao
+    - name: dhruvinsh
+      url-base: https://github.com/dhruvinsh
 
   projects:
     - name: zmk
@@ -39,7 +45,19 @@ manifest:
           - edtt
           - trusted-firmware-m
           - chre
-
+    - name: zmk-helpers
+      remote: urob
+      revision: v0.3
+    - name: zmk-auto-layer
+      remote: urob
+      revision: v0.3
+    - name: zmk-vim-mode
+      remote: rafaelromao
+      revision: main
+    - name: zmk-tri-state
+      remote: dhruvinsh
+      revision: main
+      
     # ---- ZMK 4.1 DYA feature modules ----
     - name: zmk-behavior-runtime-sensor-rotate
     - name: zmk-module-ble-management
