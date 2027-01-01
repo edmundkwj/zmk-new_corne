@@ -432,10 +432,10 @@
     QWERTY {
     display-name = "QWERTY";
     bindings = <
-        &kp TAB    &kp Q         &kp W        &kp E        &kp R         &kp T                                &kp UP               &kp Y  &kp U         &kp I         &kp O           &kp P             &kp MINUS
-        &lt L_VIM GRAVE  &hml LCTRL A  &hml LALT S  &hml LGUI D  &hml LSHFT F  &kp G                 &kp LEFT &kp ENTER &kp RIGHT  &kp H  &hmr RSHFT J  &hmr RGUI K   &hmr RALT L     &hmr RCTRL SEMI   &kp SQT
-        &globebslh &lt L_SYS Z   &kp X        &kp C        AS(V)         &kp B         &kp RET                &kp DOWN             &kp N  &kp M         &kp COMMA     &kp DOT         &kp FSLH          &hmr GLOBE EQUAL
-                                &tog L_MOUFUN   &lt L_NUMSYM ESC        &kp SPACE                                                &lt L_NUMSYM RET     &bspcdel      &mo L_NAV
+        &kp TAB    &kp Q         &kp W        &kp E        &kp R               &kp T                       &kp UP               &kp Y  &kp U         &kp I         &kp O           &kp P             &kp MINUS
+        &lt L_VIM GRAVE  &hml LCTRL A  &hml LALT S  &hml LGUI D  &hml LSHFT F  &kp G              &kp LEFT &kp ENTER &kp RIGHT  &kp H  &hmr RSHFT J  &hmr RGUI K   &hmr RALT L     &hmr RCTRL SEMI   &kp SQT
+        &globebslh &lt L_SYS Z   &kp X        &kp C              AS(V)         &kp B   &kp RET             &kp DOWN             &kp N  &kp M         &kp COMMA     &kp DOT         &kp FSLH          &hmr GLOBE EQUAL
+                                &tog L_MOUFUN   &lt L_NUMSYM ESC        &kp SPACE                                               &lt L_NUMSYM RET     &bspcdel      &mo L_NAV
     >;
         sensor-bindings = <&rsr_vol &rsr_trans>;
    };
