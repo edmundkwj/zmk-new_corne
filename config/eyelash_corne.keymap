@@ -455,8 +455,8 @@
     display-name = "NumSym";            
     bindings = <
         &kp CAPS        &kp N1    &kp N2    &kp N3     &kp N4     &kp N5                            &kp UP               &kp AMPS     &kp LT    &kp EQUAL       &kp GT    &kp PIPE   &kp HASH
-        &kp LG(LS(N4))  &kp N6    &kp N7    &kp N8     &kp N9     &kp N0                   &kp LEFT &kp ENTER &kp RIGHT  &kp LBKT     &kp LPAR  &kp COLON       &kp RPAR  &kp RBKT   &kp PRCNT
-        &kp EQUAL       &kp LPAR  &kp PLUS  &kp MINUS  &kp RPAR   &kp KP_DOT     &mkp MB1           &kp DOWN             &kp DLLR     &kp LBRC  &kp KP_MULTIPLY &kp RBRC  &kp CARET  &kp EXCL
+        &kp LG(LS(N4))  &kp N6    &kp N7    &kp N8     &kp N9     &kp N0                   &kp LEFT &mkp MB2 &kp RIGHT   &kp LBKT     &kp LPAR  &kp COLON       &kp RPAR  &kp RBKT   &kp PRCNT
+        &kp EQUAL       &kp LPAR  &kp PLUS  &kp MINUS  &kp RPAR   &kp KP_DOT     &kp SPACE          &kp DOWN             &kp DLLR     &kp LBRC  &kp KP_MULTIPLY &kp RBRC  &kp CARET  &kp EXCL
                                             &none      &none      &none                                                  &kp AT       &kp PLUS  &kp MINUS
     >;
         sensor-bindings = <&rsr_vol &rsr_trans>;
@@ -476,9 +476,9 @@
     NAVIGATION {        
     display-name = "Navigation";            
     bindings = <
-        &appswtnxt  &kp LG(Q)    &kp LG(W)   &kp LG(E)   &kp LG(R)   &kp LG(T)                       &kp UP              &none  &kp LC(LEFT)  &kp LC(DOWN)  &kp LC(UP)    &kp LC(RIGHT) &none
-        &appPwinN   &kp LG(A)    &kp LG(S)   &kp LG(D)   &kp LG(F)   &kp LG(G)            &kp LEFT &kp ENTER &kp RIGHT   &none  &kp LEFT      &kp DOWN      &kp UP        &kp RIGHT     &none
-        &winPglobe  &kp LG(Z)    &kp LG(X)   &kp LG(C)   &kp LG(V)   &kp LG(B)   &mkp MB1           &kp DOWN             &none  &kp LA(LEFT)  &kp LG(LEFT)  &kp LG(RIGHT) &kp LA(RIGHT) &none
+        &appswtnxt  &kp LG(Q)    &kp LG(W)   &kp LG(E)   &kp LG(R)   &kp LG(T)                     &kp UP                &none  &kp LC(LEFT)  &kp LC(DOWN)  &kp LC(UP)    &kp LC(RIGHT) &none
+        &appPwinN   &kp LG(A)    &kp LG(S)   &kp LG(D)   &kp LG(F)   &kp LG(G)            &kp LEFT &mkp MB1 &kp RIGHT    &none  &kp LEFT      &kp DOWN      &kp UP        &kp RIGHT     &none
+        &winPglobe  &kp LG(Z)    &kp LG(X)   &kp LG(C)   &kp LG(V)   &kp LG(B)   &kp SPACE         &kp DOWN              &none  &kp LA(LEFT)  &kp LG(LEFT)  &kp LG(RIGHT) &kp LA(RIGHT) &none
                                             &none       &none       &none                                                &none  &none         &none
     >;
         sensor-bindings = <&rsr_vol &rsr_trans>;
@@ -500,7 +500,7 @@
     bindings = <
         &none  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5                       &kp UP               &none  &kp LG(X)      &kp LG(C)      &kp LG(V)     &kp LG(Z)       &none
         &none  &kp F6  &kp F7  &kp F8  &kp F9  &kp F10             &kp LEFT &kp ENTER &kp RIGHT  &none  &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_UP  &mmv MOVE_RIGHT &none
-        &none  &none   &none   &none   &none   &none     &kp RET            &kp DOWN             &none  &msc SCRL_LEFT &msc SCRL_DOWN &msc SCRL_UP  &msc SCRL_RIGHT &none
+        &none  &none   &none   &none   &none   &none     &kp SPACE          &kp DOWN             &none  &msc SCRL_LEFT &msc SCRL_DOWN &msc SCRL_UP  &msc SCRL_RIGHT &none
                         &tog L_MOUFUN  &none   &none                                             &mkp MB1  &mkp MB2    &none
     >;
         sensor-bindings = <&rsr_vol &rsr_trans>;
